@@ -1,0 +1,336 @@
+.dashboard {
+  width: 100%;
+}
+
+.header {
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  color: #fff;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: #94a3b8;
+  font-size: 15px;
+}
+
+/* ===========================
+   Wallet Card
+=========================== */
+
+.walletCard {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 18px;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+.walletTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.walletIcon {
+  width: 70px;
+  height: 70px;
+  border-radius: 16px;
+  background: rgba(252, 91, 63, 0.15);
+  color: #fc5b3f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.walletTop h3 {
+  color: #94a3b8;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.walletTop h2 {
+  font-size: 42px;
+  color: #fff;
+  margin-bottom: 18px;
+}
+
+.walletTop p {
+  color: #94a3b8;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.walletTop span {
+  color: #fff;
+  font-weight: 600;
+}
+
+.walletButtons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.creditButton,
+.withdrawButton {
+  padding: 14px 26px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.creditButton {
+  background: #fc5b3f;
+  color: white;
+  border: none;
+}
+
+.creditButton:hover {
+  background: #e74b30;
+  transform: translateY(-2px);
+}
+
+.withdrawButton {
+  background: transparent;
+  color: white;
+  border: 1px solid #334155;
+}
+
+.withdrawButton:hover {
+  border-color: #fc5b3f;
+  background: #1e293b;
+}
+
+/* ===========================
+   Stats
+=========================== */
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 30px;
+}
+
+.statCard {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 18px;
+  padding: 24px;
+  transition: .3s;
+}
+
+.statCard:hover {
+  border-color: #fc5b3f;
+  transform: translateY(-4px);
+}
+
+.statIcon {
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+  background: rgba(252, 91, 63, .15);
+  color: #fc5b3f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.statCard h4 {
+  color: #94a3b8;
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.statCard h2 {
+  color: white;
+  font-size: 30px;
+}
+
+/* ===========================
+   Bottom Grid
+=========================== */
+
+.bottomGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 24px;
+}
+
+.infoCard,
+.activityCard {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 18px;
+  padding: 28px;
+}
+
+.infoCard h3,
+.activityCard h3 {
+  color: white;
+  margin-bottom: 24px;
+}
+
+.infoRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #1f2937;
+}
+
+.infoRow:last-child {
+  border-bottom: none;
+}
+
+.infoRow span {
+  color: #94a3b8;
+}
+
+.infoRow strong {
+  color: white;
+}
+
+/* ===========================
+   Activity
+=========================== */
+
+.activityHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.activityHeader button {
+  background: none;
+  border: none;
+  color: #fc5b3f;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.activityItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid #1f2937;
+}
+
+.activityItem:last-child {
+  border-bottom: none;
+}
+
+.activityLeft {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.activityIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(252, 91, 63, .15);
+  color: #fc5b3f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.activityLeft h4 {
+  color: white;
+  margin-bottom: 5px;
+  font-size: 15px;
+}
+
+.activityLeft p {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width: 992px) {
+
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bottomGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .walletTop {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .header h1 {
+    font-size: 26px;
+  }
+
+  .walletTop h2 {
+    font-size: 34px;
+  }
+
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .walletButtons {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .creditButton,
+  .withdrawButton {
+    width: 100%;
+  }
+
+}
+
+@media (max-width: 576px) {
+
+  .walletCard,
+  .statCard,
+  .infoCard,
+  .activityCard {
+    padding: 20px;
+  }
+
+  .walletTop h2 {
+    font-size: 28px;
+  }
+
+  .header h1 {
+    font-size: 22px;
+  }
+
+  .activityLeft {
+    gap: 10px;
+  }
+
+  .activityIcon {
+    width: 42px;
+    height: 42px;
+  }
+
+}

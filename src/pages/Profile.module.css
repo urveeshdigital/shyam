@@ -1,0 +1,298 @@
+.dashboard {
+  width: 100%;
+}
+
+.header {
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  color: #fff;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: #8899aa;
+}
+
+.profileCard {
+  background: #111827;
+  border: 1px solid #1e2a3a;
+  border-radius: 18px;
+  padding: 30px;
+}
+
+.tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #1f2937;
+  padding-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.tabButton {
+  background: transparent;
+  color: #94a3b8;
+  border: 1px solid #263445;
+  padding: 12px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.tabButton:hover {
+  color: white;
+  border-color: #fc5b3f;
+}
+
+.activeTab {
+  background: #fc5b3f;
+  color: #fff;
+  border-color: #fc5b3f;
+}
+
+.profileForm {
+  width: 100%;
+}
+
+.formSection {
+  margin-top: 10px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-bottom: 22px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.formGroup label {
+  color: #fff;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+  width: 100%;
+  background: #0f172a;
+  color: #fff;
+  border: 1px solid #263445;
+  border-radius: 10px;
+  padding: 13px 15px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.formGroup textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.formGroup input::placeholder,
+.formGroup textarea::placeholder {
+  color: #64748b;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus,
+.formGroup select:focus {
+  border-color: #fc5b3f;
+  box-shadow: 0 0 0 3px rgba(252, 91, 63, 0.15);
+}
+
+.formGroup select {
+  cursor: pointer;
+}
+
+.formGroup option {
+  background: #111827;
+  color: #fff;
+}
+
+.actionButtons {
+  display: flex;
+  gap: 15px;
+  margin-top: 35px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+.saveButton {
+  background: #fc5b3f;
+  color: #fff;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.saveButton:hover:not(:disabled) {
+  background: #e94d30;
+  transform: translateY(-2px);
+}
+
+.saveButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.resetButton {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #334155;
+  padding: 14px 28px;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.resetButton:hover {
+  background: #1e293b;
+  border-color: #fc5b3f;
+}
+
+.successMessage,
+.errorMessage {
+  padding: 15px 18px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.successMessage {
+  background: rgba(34, 197, 94, 0.15);
+  border: 1px solid #22c55e;
+  color: #22c55e;
+}
+
+.errorMessage {
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid #ef4444;
+  color: #ef4444;
+}
+
+.loading {
+  color: #ffffff;
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 18px;
+}
+
+.loading::after {
+  content: "...";
+  animation: dots 1.2s infinite;
+}
+
+@keyframes dots {
+  0% {
+    content: ".";
+  }
+
+  33% {
+    content: "..";
+  }
+
+  66% {
+    content: "...";
+  }
+
+  100% {
+    content: ".";
+  }
+}
+
+@media (max-width: 992px) {
+  .profileCard {
+    padding: 24px;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .tabs {
+    gap: 10px;
+  }
+
+  .tabButton {
+    flex: 1;
+    min-width: 140px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header h1 {
+    font-size: 24px;
+  }
+
+  .profileCard {
+    padding: 20px;
+  }
+
+  .tabs {
+    flex-direction: column;
+  }
+
+  .tabButton {
+    width: 100%;
+  }
+
+  .actionButtons {
+    flex-direction: column;
+  }
+
+  .saveButton,
+  .resetButton {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .profileCard {
+    padding: 16px;
+  }
+
+  .formGroup input,
+  .formGroup select,
+  .formGroup textarea {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .saveButton,
+  .resetButton {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .header {
+    margin-bottom: 20px;
+  }
+
+  .header h1 {
+    font-size: 22px;
+  }
+
+  .header p {
+    font-size: 14px;
+  }
+}

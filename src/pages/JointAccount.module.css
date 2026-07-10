@@ -1,0 +1,552 @@
+/* ==========================================
+   JOINT ACCOUNT PAGE - COMPLETE STYLES
+   ========================================== */
+
+.page {
+  width: 100%;
+  min-height: 100vh;
+  background: #0a0e1a;
+  color: #fff;
+}
+
+/* ==========================================
+   HERO SECTION
+   ========================================== */
+
+.heroSection {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.heroBg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.heroOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(10, 14, 26, 0.9) 0%, rgba(10, 14, 26, 0.6) 50%, rgba(10, 14, 26, 0.85) 100%);
+}
+
+.heroText {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #00d4ff, #0072ff);
+  padding: 6px 20px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.heroText h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  margin-bottom: 16px;
+  line-height: 1.2;
+  background: linear-gradient(135deg, #ffffff 0%, #94a3b8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.heroText p {
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+
+/* ==========================================
+   CONTENT
+   ========================================== */
+
+.content {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 60px 24px 40px;
+}
+
+/* ==========================================
+   ACCOUNT INTRO
+   ========================================== */
+
+.accountIntro {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 50px;
+  padding: 30px 40px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.01));
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.accountIntro p {
+  color: #cbd5e1;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   ACCOUNTS GRID
+   ========================================== */
+
+.accountsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-bottom: 60px;
+}
+
+.accountCard {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.01));
+  border-radius: 20px;
+  padding: 28px 24px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.accountCard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #00d4ff, #0072ff);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.accountCard:hover {
+  transform: translateY(-8px);
+  border-color: rgba(0, 212, 255, 0.2);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+}
+
+.accountCard:hover::before {
+  opacity: 1;
+}
+
+.accountBadge {
+  display: inline-block;
+  padding: 6px 18px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 16px;
+  letter-spacing: 0.5px;
+}
+
+.accountDetails {
+  margin: 16px 0;
+  text-align: left;
+}
+
+.detailItem {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.detailItem:last-child {
+  border-bottom: none;
+}
+
+.detailLabel {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.detailValue {
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.featureList {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 20px;
+  text-align: left;
+}
+
+.featureList li {
+  padding: 5px 0;
+  color: #cbd5e1;
+  font-size: 13px;
+  position: relative;
+  padding-left: 22px;
+}
+
+.featureList li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #00d4ff;
+  font-weight: 700;
+}
+
+.getStartedBtn {
+  padding: 12px 24px;
+  background: transparent;
+  border: 2px solid rgba(0, 212, 255, 0.3);
+  border-radius: 10px;
+  color: #00d4ff;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.getStartedBtn:hover {
+  background: linear-gradient(135deg, #00d4ff, #0072ff);
+  border-color: transparent;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0, 114, 255, 0.35);
+}
+
+/* ==========================================
+   JOINT SECTION
+   ========================================== */
+
+.jointSection {
+  background: linear-gradient(145deg, rgba(0, 212, 255, 0.03), rgba(0, 114, 255, 0.02));
+  border-radius: 24px;
+  padding: 50px 40px;
+  border: 1px solid rgba(0, 212, 255, 0.08);
+  margin-bottom: 60px;
+}
+
+.jointContent h2 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #ffffff, #94a3b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 40px;
+}
+
+.jointGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.jointCard {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.01));
+  border-radius: 16px;
+  padding: 30px 24px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.jointCard:hover {
+  transform: translateY(-6px);
+  border-color: rgba(0, 212, 255, 0.2);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.jointIcon {
+  font-size: 42px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.jointCard h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.jointCard p {
+  color: #94a3b8;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   COMPARISON TABLE
+   ========================================== */
+
+.comparisonSection {
+  margin-bottom: 60px;
+}
+
+.comparisonSection h2 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #ffffff, #94a3b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 30px;
+}
+
+.comparisonTable {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.01));
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  overflow: hidden;
+}
+
+.tableHeader {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  background: rgba(0, 212, 255, 0.08);
+  padding: 14px 16px;
+  font-weight: 700;
+  color: #00d4ff;
+  font-size: 14px;
+}
+
+.tableRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  transition: background 0.3s ease;
+}
+
+.tableRow:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.tableRow:last-child {
+  border-bottom: none;
+}
+
+.tableCell {
+  color: #cbd5e1;
+  font-size: 14px;
+  padding: 4px 0;
+}
+
+.tableHeader .tableCell {
+  color: #00d4ff;
+  font-weight: 700;
+}
+
+/* ==========================================
+   FOOTER INFO
+   ========================================== */
+
+.footerInfo {
+  margin-top: 20px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.footerGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.footerItem h4 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+
+.footerItem ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footerItem ul li {
+  color: #cbd5e1;
+  font-size: 14px;
+  padding: 4px 0;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footerItem ul li:hover {
+  color: #00d4ff;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+   ========================================== */
+
+@media (max-width: 1024px) {
+  .accountsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .jointGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .heroSection {
+    height: 50vh;
+    min-height: 320px;
+  }
+
+  .content {
+    padding: 32px 16px 24px;
+  }
+
+  .accountIntro {
+    padding: 20px;
+  }
+
+  .accountIntro p {
+    font-size: 15px;
+  }
+
+  .accountsGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .jointGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .jointSection {
+    padding: 30px 20px;
+  }
+
+  .comparisonTable {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .tableHeader,
+  .tableRow {
+    min-width: 500px;
+  }
+
+  .footerGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  .jointContent h2,
+  .comparisonSection h2 {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroText h1 {
+    font-size: 1.8rem;
+  }
+
+  .heroText p {
+    font-size: 0.95rem;
+  }
+
+  .badge {
+    font-size: 12px;
+    padding: 4px 16px;
+  }
+
+  .accountsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .accountCard {
+    padding: 24px 18px;
+  }
+
+  .footerGrid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .jointContent h2,
+  .comparisonSection h2 {
+    font-size: 22px;
+  }
+
+  .jointCard {
+    padding: 24px 18px;
+  }
+
+  .accountIntro {
+    padding: 16px;
+  }
+
+  .accountIntro p {
+    font-size: 14px;
+  }
+}
+
+/* ==========================================
+   ANIMATIONS
+   ========================================== */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.accountCard {
+  animation: fadeInUp 0.6s ease-out forwards;
+  opacity: 0;
+}
+
+.accountCard:nth-child(1) { animation-delay: 0.1s; }
+.accountCard:nth-child(2) { animation-delay: 0.2s; }
+.accountCard:nth-child(3) { animation-delay: 0.3s; }
+.accountCard:nth-child(4) { animation-delay: 0.4s; }
+
+.jointCard {
+  animation: fadeInUp 0.6s ease-out forwards;
+  opacity: 0;
+}
+
+.jointCard:nth-child(1) { animation-delay: 0.1s; }
+.jointCard:nth-child(2) { animation-delay: 0.2s; }
+.jointCard:nth-child(3) { animation-delay: 0.3s; }

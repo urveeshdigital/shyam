@@ -1,0 +1,160 @@
+.loginPage {
+  min-height: calc(100vh - 64px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 2rem;
+}
+
+.loginBg {
+  position: fixed;
+  inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1400&q=80');
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.15);
+  z-index: 0;
+}
+
+.loginOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 14, 26, 0.85);
+  z-index: 0;
+}
+
+.loginBox {
+  position: relative;
+  z-index: 2;
+  background: #111827;
+  border: 1px solid #1e2a3a;
+  border-radius: 16px;
+  padding: 40px;
+  width: 100%;
+  max-width: 420px;
+}
+
+.loginHeader {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.logoIcon {
+  width: 52px;
+  height: 52px;
+  background: #FC5B3F;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 18px;
+  color: white;
+  margin: 0 auto 16px;
+}
+
+.loginHeader h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 6px;
+}
+
+.loginHeader p {
+  font-size: 14px;
+  color: #8899aa;
+}
+
+.loginForm {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.formGroup label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #c5d0de;
+}
+
+.formGroup input {
+  background: #0a0e1a;
+  border: 1px solid #1e2a3a;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: white;
+  outline: none;
+  transition: border 0.2s;
+  font-family: inherit;
+}
+
+.formGroup input:focus {
+  border-color: #FC5B3F;
+}
+
+.formGroup input::placeholder {
+  color: #4a5568;
+}
+
+.forgotRow {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -8px;
+}
+
+.forgotLink {
+  font-size: 13px;
+  color: #FC5B3F;
+  text-decoration: none;
+}
+
+.forgotLink:hover {
+  text-decoration: underline;
+}
+
+.submitBtn {
+  background: #FC5B3F;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 13px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 4px;
+}
+
+.submitBtn:hover {
+  background: #e04a30;
+}
+
+.loginFooter {
+  text-align: center;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #1e2a3a;
+}
+
+.loginFooter p {
+  font-size: 13px;
+  color: #8899aa;
+}
+
+.regLink {
+  color: #FC5B3F;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.regLink:hover {
+  text-decoration: underline;
+}

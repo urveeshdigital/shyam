@@ -1,0 +1,570 @@
+/* ==========================================
+   AUTOCHARTIST PAGE - COMPLETE STYLES
+   ========================================== */
+
+.page {
+  width: 100%;
+  min-height: 100vh;
+  background: #0a0e1a;
+  color: #fff;
+}
+
+/* ==========================================
+   HERO SECTION
+   ========================================== */
+
+.heroSection {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.heroBg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.heroOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(10, 14, 26, 0.9) 0%, rgba(10, 14, 26, 0.6) 50%, rgba(10, 14, 26, 0.85) 100%);
+}
+
+.heroText {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 900px;
+  padding: 0 20px;
+}
+
+.badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #00d4ff, #0072ff);
+  padding: 6px 20px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.heroText h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  margin-bottom: 16px;
+  line-height: 1.2;
+  background: linear-gradient(135deg, #ffffff 0%, #94a3b8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.heroText p {
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+
+/* ==========================================
+   CONTENT
+   ========================================== */
+
+.content {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 60px 24px 40px;
+}
+
+/* ==========================================
+   AUTOCHARTIST INFO
+   ========================================== */
+
+.autochartistInfo {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.01));
+  border-radius: 20px;
+  padding: 40px 48px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  margin-bottom: 60px;
+  transition: all 0.3s ease;
+}
+
+.autochartistInfo:hover {
+  border-color: rgba(0, 212, 255, 0.2);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.infoContent p {
+  color: #cbd5e1;
+  font-size: 17px;
+  line-height: 1.9;
+  margin-bottom: 0;
+}
+
+/* ==========================================
+   SECTION
+   ========================================== */
+
+.section {
+  margin-bottom: 70px;
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.sectionBadge {
+  display: inline-block;
+  background: rgba(0, 212, 255, 0.1);
+  color: #00d4ff;
+  padding: 6px 20px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+  border: 1px solid rgba(0, 212, 255, 0.15);
+}
+
+.sectionHeader h2 {
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 700;
+  background: linear-gradient(135deg, #ffffff, #94a3b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 12px;
+}
+
+.sectionHeader p {
+  color: #94a3b8;
+  font-size: 17px;
+}
+
+/* ==========================================
+   FEATURES GRID
+   ========================================== */
+
+.featuresGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.featureCard {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.01));
+  border-radius: 20px;
+  padding: 32px 28px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.featureCard:hover {
+  transform: translateY(-8px);
+  border-color: rgba(0, 212, 255, 0.3);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+}
+
+.featureIcon {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.featureCard h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.featureCard p {
+  color: #94a3b8;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   VPS SECTION
+   ========================================== */
+
+.vpsSection {
+  background: linear-gradient(145deg, rgba(0, 212, 255, 0.03), rgba(0, 114, 255, 0.02));
+  border-radius: 24px;
+  padding: 50px 40px;
+  border: 1px solid rgba(0, 212, 255, 0.08);
+  margin-bottom: 60px;
+}
+
+.vpsHeader {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.vpsBadge {
+  display: inline-block;
+  background: linear-gradient(135deg, #00d4ff, #0072ff);
+  color: #fff;
+  padding: 6px 20px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.vpsHeader h2 {
+  font-size: 32px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #ffffff, #94a3b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 8px;
+}
+
+.vpsHeader p {
+  color: #94a3b8;
+  font-size: 17px;
+}
+
+.vpsInfo {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin-bottom: 30px;
+  border-left: 3px solid #00d4ff;
+}
+
+.vpsInfo p {
+  color: #cbd5e1;
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.vpsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.vpsCard {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.01));
+  border-radius: 16px;
+  padding: 28px 24px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.vpsCard:hover {
+  transform: translateY(-6px);
+  border-color: rgba(0, 212, 255, 0.2);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.vpsIcon {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.vpsCard h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.vpsCard p {
+  color: #94a3b8;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   WHY SECTION
+   ========================================== */
+
+.whySection {
+  margin-bottom: 60px;
+}
+
+.whySection h2 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #ffffff, #94a3b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 40px;
+}
+
+.whyGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.whyCard {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.01));
+  border-radius: 16px;
+  padding: 28px 20px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.whyCard:hover {
+  transform: translateY(-6px);
+  border-color: rgba(0, 212, 255, 0.2);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.whyIcon {
+  font-size: 36px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.whyCard h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.whyCard p {
+  color: #94a3b8;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   FOOTER INFO
+   ========================================== */
+
+.footerInfo {
+  margin-top: 20px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.footerGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.footerItem h4 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+
+.footerItem ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footerItem ul li {
+  color: #cbd5e1;
+  font-size: 14px;
+  padding: 4px 0;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footerItem ul li:hover {
+  color: #00d4ff;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+   ========================================== */
+
+@media (max-width: 1024px) {
+  .featuresGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .vpsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .whyGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .heroSection {
+    height: 50vh;
+    min-height: 320px;
+  }
+
+  .content {
+    padding: 32px 16px 24px;
+  }
+
+  .autochartistInfo {
+    padding: 28px 24px;
+  }
+
+  .featuresGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .vpsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .vpsSection {
+    padding: 30px 20px;
+  }
+
+  .whyGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footerGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  .vpsHeader h2,
+  .whySection h2 {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroText h1 {
+    font-size: 1.8rem;
+  }
+
+  .heroText p {
+    font-size: 0.95rem;
+  }
+
+  .badge {
+    font-size: 12px;
+    padding: 4px 16px;
+  }
+
+  .autochartistInfo {
+    padding: 20px 16px;
+  }
+
+  .infoContent p {
+    font-size: 14px;
+  }
+
+  .featureCard {
+    padding: 24px 20px;
+  }
+
+  .vpsCard {
+    padding: 24px 18px;
+  }
+
+  .whyGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .whyCard {
+    padding: 24px 18px;
+  }
+
+  .footerGrid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .vpsHeader h2,
+  .whySection h2 {
+    font-size: 22px;
+  }
+
+  .sectionHeader h2 {
+    font-size: 1.5rem;
+  }
+
+  .vpsInfo {
+    padding: 16px 18px;
+  }
+
+  .vpsInfo p {
+    font-size: 14px;
+  }
+}
+
+/* ==========================================
+   ANIMATIONS
+   ========================================== */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.featureCard {
+  animation: fadeInUp 0.6s ease-out forwards;
+  opacity: 0;
+}
+
+.featureCard:nth-child(1) { animation-delay: 0.1s; }
+.featureCard:nth-child(2) { animation-delay: 0.2s; }
+.featureCard:nth-child(3) { animation-delay: 0.3s; }
+
+.vpsCard {
+  animation: fadeInUp 0.6s ease-out forwards;
+  opacity: 0;
+}
+
+.vpsCard:nth-child(1) { animation-delay: 0.1s; }
+.vpsCard:nth-child(2) { animation-delay: 0.2s; }
+.vpsCard:nth-child(3) { animation-delay: 0.3s; }
+
+.whyCard {
+  animation: fadeInUp 0.6s ease-out forwards;
+  opacity: 0;
+}
+
+.whyCard:nth-child(1) { animation-delay: 0.1s; }
+.whyCard:nth-child(2) { animation-delay: 0.2s; }
+.whyCard:nth-child(3) { animation-delay: 0.3s; }
+.whyCard:nth-child(4) { animation-delay: 0.4s; }

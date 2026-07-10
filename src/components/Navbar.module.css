@@ -1,0 +1,259 @@
+.nav {
+  background: var(--nav-bg);
+  border-bottom: 1px solid var(--border);
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logoIcon {
+  width: 38px;
+  height: 38px;
+  background: var(--orange);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 15px;
+  color: white;
+  flex-shrink: 0;
+}
+
+.logoText {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-white);
+  line-height: 1.2;
+}
+
+.logoText span {
+  display: block;
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.navItem {
+  position: relative;
+}
+
+.navLink {
+  padding: 0 14px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  color: var(--text-light);
+  font-size: 13px;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s;
+  gap: 4px;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.navLink:hover {
+  color: var(--text-white);
+  border-bottom-color: var(--orange);
+}
+
+.arrow {
+  font-size: 10px;
+  transition: transform 0.2s;
+}
+
+.dropdown {
+  position: absolute;
+  top: 64px;
+  left: 0;
+  background: var(--nav-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  min-width: 190px;
+  padding: 8px 0;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  z-index: 200;
+}
+
+.dropLink {
+  display: block;
+  padding: 9px 16px;
+  color: var(--text-light);
+  font-size: 13px;
+  text-decoration: none;
+  transition: all 0.15s;
+}
+
+.dropLink:hover {
+  background: #1a2540;
+  color: var(--text-white);
+  padding-left: 20px;
+}
+
+.dropSection {
+  padding: 6px 16px 2px;
+  font-size: 10px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-top: 4px;
+}
+/* ===== Trading Mega Dropdown ===== */
+
+.megaDropdown {
+  position: absolute;
+  top: 64px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 900px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+
+  background: var(--nav-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 28px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, .45);
+  z-index: 999;
+}
+
+.dropdownColumn h4 {
+  color: var(--text-white);
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+
+.dropdownColumn .dropLink {
+  display: block;
+  padding: 8px 0;
+  color: var(--text-light);
+  text-decoration: none;
+  transition: .3s;
+}
+
+.dropdownColumn .dropLink:hover {
+  color: var(--orange);
+  padding-left: 8px;
+  background: transparent;
+}
+
+.navCta {
+  background: var(--orange);
+  color: white;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  margin-left: 8px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+
+.navCta:hover {
+  background: var(--orange-dark);
+}
+.logoImage {
+  height: 95px;
+  width: auto;
+  object-fit: contain;
+}
+.menuBtn{
+    display:none;
+    background:none;
+    border:none;
+    color:white;
+    font-size:28px;
+    cursor:pointer;
+}
+@media (max-width:991px){
+
+.nav{
+    padding:0 20px;
+    height:70px;
+}
+
+.menuBtn{
+    display:block;
+}
+
+.navLinks{
+    position:absolute;
+    top:70px;
+    left:0;
+
+    width:100%;
+
+    background:var(--nav-bg);
+
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+
+    max-height:0;
+    overflow:hidden;
+
+    transition:.35s;
+}
+
+.active{
+    max-height:900px;
+    padding:15px 0;
+}
+
+.navLink{
+    width:100%;
+    height:auto;
+    padding:16px 25px;
+}
+
+.navItem{
+    width:100%;
+}
+
+.dropdown,
+.megaDropdown{
+    position:static;
+    transform:none;
+    width:100%;
+    display:block;
+    border:none;
+    box-shadow:none;
+    padding-left:20px;
+}
+
+.dropdownColumn{
+    margin-bottom:20px;
+}
+
+.logoImage{
+    height:70px;
+}
+
+}

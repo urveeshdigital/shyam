@@ -1,0 +1,57 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+:root {
+  --orange: #FC5B3F;
+  --orange-dark: #e04a30;
+  --teal: #2a9d8f;
+  --dark-bg: #0d1b2a;
+  --card-bg: #112240;
+  --card-dark: #1a1a2e;
+  --nav-bg: #0d1b2a;
+  --border: #1e3a5f;
+  --text-muted: #8899aa;
+  --text-light: #c5d0de;
+  --text-white: #ffffff;
+  --section-alt: #0a1628;
+  --section-light: #f8f4f0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--dark-bg);
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--dark-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--orange);
+}

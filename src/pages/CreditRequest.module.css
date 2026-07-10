@@ -1,0 +1,300 @@
+.dashboard {
+  width: 100%;
+}
+
+.header {
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  color: #fff;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: #94a3b8;
+  font-size: 15px;
+}
+
+/* ==========================
+   Messages
+========================== */
+
+.successMessage,
+.errorMessage {
+  padding: 15px 18px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.successMessage {
+  background: rgba(34, 197, 94, 0.15);
+  border: 1px solid #22c55e;
+  color: #22c55e;
+}
+
+.errorMessage {
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid #ef4444;
+  color: #ef4444;
+}
+
+/* ==========================
+   Main Card
+========================== */
+
+.creditCard {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 18px;
+  padding: 30px;
+}
+
+/* ==========================
+   QR Card
+========================== */
+
+.qrCard {
+  border: 1px solid #263445;
+  background: #0f172a;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 35px;
+}
+
+.qrHeader {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.qrHeader h2 {
+  color: white;
+  margin-bottom: 5px;
+}
+
+.qrHeader p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.qrImageWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.qrImage {
+  width: 250px;
+  height: 250px;
+  object-fit: contain;
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.noQr {
+  color: #94a3b8;
+  padding: 50px;
+}
+
+/* ==========================
+   Form
+========================== */
+
+.sectionTitle {
+  color: white;
+  margin-bottom: 25px;
+  font-size: 22px;
+}
+
+.formSection {
+  margin-top: 20px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 22px;
+  margin-bottom: 22px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.formGroup label {
+  color: white;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.formGroup span {
+  color: #fc5b3f;
+}
+
+.formGroup input,
+.formGroup textarea {
+  width: 100%;
+  background: #0f172a;
+  color: white;
+  border: 1px solid #263445;
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 14px;
+  outline: none;
+  transition: .3s;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus {
+  border-color: #fc5b3f;
+  box-shadow: 0 0 0 3px rgba(252,91,63,.15);
+}
+
+.formGroup textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* ==========================
+   Upload
+========================== */
+
+.uploadBox {
+  border: 2px dashed #334155;
+  border-radius: 14px;
+  padding: 35px;
+  text-align: center;
+  cursor: pointer;
+  transition: .3s;
+  background: #0f172a;
+}
+
+.uploadBox:hover {
+  border-color: #fc5b3f;
+  background: rgba(252,91,63,.05);
+}
+
+.uploadBox h4 {
+  color: white;
+  margin: 15px 0 8px;
+}
+
+.uploadBox p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.filePreview {
+  margin-top: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(34,197,94,.12);
+  color: #22c55e;
+  border: 1px solid #22c55e;
+  padding: 12px 16px;
+  border-radius: 10px;
+  word-break: break-word;
+}
+
+/* ==========================
+   Buttons
+========================== */
+
+.actionButtons {
+  margin-top: 35px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.submitButton {
+  background: #fc5b3f;
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.submitButton:hover:not(:disabled) {
+  background: #e64b31;
+  transform: translateY(-2px);
+}
+
+.submitButton:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:992px){
+
+.formGrid{
+grid-template-columns:1fr;
+}
+
+.creditCard{
+padding:25px;
+}
+
+}
+
+@media(max-width:768px){
+
+.header h1{
+font-size:24px;
+}
+
+.creditCard{
+padding:20px;
+}
+
+.qrImage{
+width:200px;
+height:200px;
+}
+
+.actionButtons{
+justify-content:center;
+}
+
+.submitButton{
+width:100%;
+}
+
+}
+
+@media(max-width:576px){
+
+.creditCard{
+padding:16px;
+}
+
+.qrHeader{
+flex-direction:column;
+text-align:center;
+}
+
+.qrImage{
+width:170px;
+height:170px;
+}
+
+.uploadBox{
+padding:25px 15px;
+}
+
+}
